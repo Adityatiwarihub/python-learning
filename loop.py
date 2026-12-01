@@ -1,13 +1,8 @@
-# A list of items
-fruits = ["apple", "banana", "cherry"]
+data = []
+i = 0
 
-# Loop through a list
-for fruit in fruits:
-    print(f"I like {fruit}s")
-
-# While loop (runs until a condition is met)
-count = 3
-while count > 0:
-    print(f"Countdown: {count}")
-    count -= 1
-print("Blast off!")
+while i < 5:
+    a = int(input("enter your number: "))
+    data.append(a)
+    i = i + 1
+    print(data)
